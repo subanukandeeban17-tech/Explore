@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    cursor: pointer;
+}
+.down{
+    background-image: url(travel2.jpg);
+    height: 100vh;
+    width: 100vw;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position:center;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    background-size: cover;
+    text-shadow: 0 0 10px rgb(126, 122, 122);    
+}
+.why{
+    background-color:white;
+    padding: 40px; 
+    font-size: large;
+    border-radius: 10px;
+}
+.india{
+    background-image:url(TN.jpg);  
+    
+}
+.vietnam{
+    background-image: url(vietnam.jpg);
+}
+.paris{
+    background-image: url(paris.jpg);
+}
+.details{
+    background-image: linear-gradient(to bottom,#eecda3,#f38fba);
+}
